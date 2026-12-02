@@ -15,11 +15,15 @@
 
 3. **Kode PBO-101 diubah menjadi PBO-001.** INSERT ditolak karena kode PBO-001 sudah dipakai buku lain, sedangkan kolom `kode` memiliki constraint UNIQUE. MySQL melempar `SQLIntegrityConstraintViolationException: Duplicate entry 'PBO-001' for key 'buku.kode'`.
 
+   ![Eksperimen 3](gambar/eksperimen-3.png)
+
 4. **Baris ps.setString(1, ...) di cariJudul dihapus.** Muncul `SQLException: No value specified for parameter 1`. Query `judul LIKE ?` memiliki satu parameter yang tidak pernah diisi, sehingga `executeQuery()` gagal.
 
 ## Menghapus Anggota 2410010001
 
 MySQL menolak (error #1451) karena anggota ini masih dipakai di tabel `peminjaman` lewat kolom `anggota_id`. Constraint FOREIGN KEY `fk_peminjaman_anggota` mencegah baris induk dihapus selama masih ada baris anak yang merujuknya.
+
+![Hapus anggota 2410010001](gambar/hapus-anggota-fk.png)
 
 ## Deklarasi Penggunaan AI
 
