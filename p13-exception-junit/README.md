@@ -41,7 +41,6 @@ Penyebab: method siapkanData() tidak dijalankan, sehingga data test tidak disiap
 Saya memakai Claude (Anthropic) untuk:
 - panduan langkah demi langkah di NetBeans dan Git
 - menyalin kode dari modul ke dalam chat
-- menulis kode method perpanjang beserta penjelasannya
 - menyusun catatan eksperimen dan README ini
 
 Proyek dan test saya jalankan sendiri di komputer saya.
